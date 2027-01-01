@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superfoods — Aviso de privacidad</title>
+  <style>
+    :root {
+      --canvas: #F1F0EA;
+      --surface: #E6E4DC;
+      --hairline: #C8C5BC;
+      --ink: #161616;
+      --ink-secondary: #56544E;
+      --green: #00A859;
+      --orange: #FF4F00;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #141413;
+        --surface: #1E1E1C;
+        --hairline: #333330;
+        --ink: #ECEBE4;
+        --ink-secondary: #9E9C94;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .topbar-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .led {
+      width: 7px;
+      height: 7px;
+      background-color: var(--green);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .lang-link {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--hairline);
+      background-color: var(--canvas);
+      padding: 4px 8px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .lang-link:hover {
+      border-color: var(--ink);
+    }
+
+    main {
+      padding: 24px 20px 28px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      margin: 0 0 20px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .disclaimer {
+      margin: 24px 0 8px;
+      padding: 12px 14px;
+      background-color: rgba(255, 79, 0, 0.08);
+      border: 1px solid rgba(255, 79, 0, 0.45);
+      border-radius: 3px;
+      font-size: 13px;
+    }
+
+    .disclaimer strong {
+      color: var(--orange);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact p {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="topbar-title">
+        <span class="led" aria-hidden="true"></span>
+        <span>SUPERFOODS APP · AVISO DE PRIVACIDAD</span>
+      </div>
+      <a class="lang-link" href="./">EN VERSION</a>
+    </header>
+
+    <main>
+      <h1>Aviso de privacidad</h1>
+      <p class="updated">Última actualización: 1 de enero de 2027</p>
+
+      <p>
+        Superfoods ("la app") está desarrollada y publicada por Alexey Belikov. Tu privacidad es una prioridad fundamental: Superfoods fue diseñada desde el inicio como una herramienta de análisis local en tu dispositivo, sin publicidad, sin rastreo y sin servidores de analítica de terceros.
+      </p>
+
+      <h2>1. Datos de Apple HealthKit</h2>
+      <p>
+        Superfoods lee datos de salud únicamente desde Apple Salud (HealthKit) mediante el framework oficial de Apple y solo después de que otorgas tu permiso expreso en iOS:
+      </p>
+      <ul>
+        <li>
+          <strong>Métricas leídas:</strong> frecuencia cardíaca, variabilidad de la frecuencia cardíaca (series de intervalos latido a latido y RMSSD), frecuencia cardíaca en reposo, frecuencia respiratoria, temperatura de la muñeca al dormir, fases y duración del sueño, conteo de pasos, distancia caminando y corriendo, energía activa quemada, entrenamientos, VO2 max, frecuencia cardíaca promedio al caminar, velocidad al caminar, así como el nivel de exposición al ruido ambiental y los eventos de ruido fuerte.
+        </li>
+        <li>
+          <strong>Procesamiento en el dispositivo:</strong> todos los datos de HealthKit se procesan y analizan exclusivamente de manera local en tu iPhone con frameworks matemáticos nativos. Los datos de HealthKit <strong>nunca se suben a servidores externos, nunca se venden y nunca se comparten con intermediarios de datos, terceros ni redes publicitarias</strong>.
+        </li>
+        <li>
+          <strong>Exclusión de iCloud:</strong> en estricto cumplimiento de las directrices de revisión del App Store de Apple (sección 5.1.3(ii)), los datos biométricos personales de HealthKit <strong>nunca se almacenan en iCloud</strong>. La sincronización con iCloud (disponible en Superfoods Pro) sincroniza únicamente tus registros de alimentos, suplementos y eventos, tu árbol de categorías personalizado y las casillas de tu lista del súper.
+        </li>
+      </ul>
+
+      <h2>2. Registros de alimentos, suplementos y eventos</h2>
+      <p>
+        Las entradas diarias de alimentos, suplementos y eventos que agregas en el Diario se guardan localmente en tu dispositivo, dentro del espacio privado de la aplicación (sandbox). Si activas la sincronización con iCloud en Superfoods Pro, estos registros se respaldan únicamente en tu contenedor privado de Apple iCloud.
+      </p>
+
+      <h2>3. Compras dentro de la app y analíticas</h2>
+      <p>
+        Superfoods Pro es una compra única opcional procesada directamente a través de Apple StoreKit 2. Superfoods no recopila ni guarda los datos de tu tarjeta, información de pago ni domicilio de facturación. Apple solo envía una confirmación anónima de la transacción para desbloquear las funciones Pro. No se utilizan SDK de rastreo ni herramientas de analítica de terceros.
+      </p>
+
+      <h2>4. Conservación y eliminación de datos</h2>
+      <p>Mantienes el control total sobre tus datos en todo momento:</p>
+      <ul>
+        <li>
+          En Superfoods Pro puedes exportar todos tus registros, la jerarquía de categorías y las clasificaciones estadísticas en cualquier momento desde <strong>Ajustes → Exportar datos (.zip)</strong>.
+        </li>
+        <li>
+          Puedes eliminar todos los datos locales desinstalando Superfoods de tu iPhone. Los permisos de lectura de HealthKit se pueden revocar en cualquier momento en <strong>Configuración de iOS → Privacidad y seguridad → Salud → Superfoods</strong>. Si tienes activada la sincronización con iCloud, puedes eliminar las copias sincronizadas desde la configuración de iCloud en iOS.
+        </li>
+      </ul>
+
+      <div class="disclaimer">
+        <strong>Aviso médico:</strong> Superfoods ofrece asociaciones estadísticas personales y tendencias de observación únicamente con fines informativos y de seguimiento. La app no realiza diagnósticos médicos ni proporciona asesoría médica, tratamiento o prevención de enfermedades. Consulta siempre a un profesional de la salud calificado antes de tomar suplementos, modificar tu dieta o cambiar tus hábitos.
+      </div>
+
+      <h2>5. Información de contacto</h2>
+      <div class="contact">
+        <p>Si tienes dudas o necesitas soporte respecto a este aviso de privacidad o la app Superfoods, comunícate con:</p>
+        <p><strong>Alexey Belikov</strong></p>
+        <p>Email: <a href="mailto:belikov.research@gmail.com">belikov.research@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/alekseybelikov">github.com/alekseybelikov</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
