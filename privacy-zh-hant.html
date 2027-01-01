@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superfoods — 隱私權政策</title>
+  <style>
+    :root {
+      --canvas: #F1F0EA;
+      --surface: #E6E4DC;
+      --hairline: #C8C5BC;
+      --ink: #161616;
+      --ink-secondary: #56544E;
+      --green: #00A859;
+      --orange: #FF4F00;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #141413;
+        --surface: #1E1E1C;
+        --hairline: #333330;
+        --ink: #ECEBE4;
+        --ink-secondary: #9E9C94;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "PingFang TC", "Heiti TC", "Microsoft JhengHei", sans-serif;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .topbar-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .led {
+      width: 7px;
+      height: 7px;
+      background-color: var(--green);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .lang-link {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--hairline);
+      background-color: var(--canvas);
+      padding: 4px 8px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .lang-link:hover {
+      border-color: var(--ink);
+    }
+
+    main {
+      padding: 24px 20px 28px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .updated {
+      margin: 0 0 20px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      letter-spacing: 0.04em;
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .disclaimer {
+      margin: 24px 0 8px;
+      padding: 12px 14px;
+      background-color: rgba(255, 79, 0, 0.08);
+      border: 1px solid rgba(255, 79, 0, 0.45);
+      border-radius: 3px;
+      font-size: 13px;
+    }
+
+    .disclaimer strong {
+      color: var(--orange);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact p {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="topbar-title">
+        <span class="led" aria-hidden="true"></span>
+        <span>SUPERFOODS APP · 隱私權政策</span>
+      </div>
+      <a class="lang-link" href="./">EN VERSION</a>
+    </header>
+
+    <main>
+      <h1>隱私權政策</h1>
+      <p class="updated">最後更新日期：2027年1月1日</p>
+
+      <p>
+        Superfoods（以下簡稱「本應用程式」）由 Alexey Belikov 開發並發布。我們將您的隱私視為最高原則：Superfoods 從設計之初即定位為純粹在裝置端運行的個人分析工具——不含廣告、不進行追蹤，也沒有任何第三方分析伺服器。
+      </p>
+
+      <h2>1. Apple HealthKit 資料</h2>
+      <p>
+        只有在您於 iOS 系統中明確授權後，本應用程式才會透過 Apple 官方的 HealthKit 框架，從 Apple「健康」App 讀取下列健康資料：
+      </p>
+      <ul>
+        <li>
+          <strong>讀取的指標：</strong>心率、心率變異度（心跳間隔序列與 RMSSD）、靜息心率、呼吸頻率、睡眠期間手腕溫度、睡眠階段與總時長、步數、步行與跑步距離、動態活動消耗熱量、體能訓練紀錄、VO2 max（最大攝氧量）、步行平均心率、步行速度，以及環境音暴露音量與高音量噪音事件。
+        </li>
+        <li>
+          <strong>裝置端處理：</strong>所有 HealthKit 資料均僅在您的 iPhone 本機透過原生數學運算框架進行處理與分析。HealthKit 資料<strong>絕對不會上傳至外部伺服器，也絕對不會出售或與資料仲介、任何第三方或廣告聯播網分享</strong>。
+        </li>
+        <li>
+          <strong>排除於 iCloud 之外：</strong>嚴格遵循 Apple App Store 審查指南（第 5.1.3(ii) 條），個人生物辨識 HealthKit 資料<strong>絕對不會儲存於 iCloud</strong>。iCloud 同步功能（僅限 Superfoods Pro）只會同步您的食物、補充品與事件記錄、自訂分類樹結構以及超市採買清單的勾選狀態。
+        </li>
+      </ul>
+
+      <h2>2. 食物、補充品與事件記錄</h2>
+      <p>
+        您在「日誌」分頁中輸入的每日食物、補充品與事件記錄，均儲存在裝置本機的應用程式專屬隱私空間（沙盒）內。若您在 Superfoods Pro 中開啟 iCloud 同步，這些記錄僅會鏡像同步至您個人的 Apple iCloud 私有容器。
+      </p>
+
+      <h2>3. App 內購買與分析工具</h2>
+      <p>
+        Superfoods Pro 為選購的單次買斷項目，直接透過 Apple StoreKit 2 處理付款。本應用程式不會收集或儲存您的信用卡號碼、付款資訊或帳單地址，僅接收 Apple 提供的匿名交易確認以解鎖 Pro 功能。本應用程式不使用任何追蹤 SDK 或第三方分析服務。
+      </p>
+
+      <h2>4. 資料保留與刪除</h2>
+      <p>您隨時保有對自身資料的完全控制權：</p>
+      <ul>
+        <li>
+          在 Superfoods Pro 中，您隨時可透過<strong>「設定」→「匯出資料 (.ZIP)」</strong>匯出所有記錄、分類層級與統計排名。
+        </li>
+        <li>
+          只要從 iPhone 移除 Superfoods App，即可刪除所有本機資料。您也隨時可在 <strong>iOS「設定」→「隱私權與安全性」→「健康」→「Superfoods」</strong>撤銷 HealthKit 讀取權限。若曾啟用 iCloud 同步，可前往 iOS 的 iCloud 設定刪除已同步的副本。
+        </li>
+      </ul>
+
+      <div class="disclaimer">
+        <strong>醫療免責聲明：</strong>Superfoods 僅供資訊參考與個人記錄追蹤之用，所提供的內容為個人統計關聯與觀察趨勢。本應用程式不構成醫療診斷，亦不提供醫療建議、治療或疾病預防。在服用任何補充品、調整飲食或改變生活習慣之前，請務必諮詢合格的醫療專業人員。
+      </div>
+
+      <h2>5. 聯絡方式</h2>
+      <div class="contact">
+        <p>若對本隱私權政策或 Superfoods 應用程式有任何疑問或支援需求，請聯絡：</p>
+        <p><strong>Alexey Belikov</strong></p>
+        <p>Email: <a href="mailto:belikov.research@gmail.com">belikov.research@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/alekseybelikov">github.com/alekseybelikov</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
