@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superfoods — 개인정보 처리방침</title>
+  <style>
+    :root {
+      --canvas: #F1F0EA;
+      --surface: #E6E4DC;
+      --hairline: #C8C5BC;
+      --ink: #161616;
+      --ink-secondary: #56544E;
+      --green: #00A859;
+      --orange: #FF4F00;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #141413;
+        --surface: #1E1E1C;
+        --hairline: #333330;
+        --ink: #ECEBE4;
+        --ink-secondary: #9E9C94;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 14px;
+      line-height: 1.75;
+      word-break: keep-all;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .topbar-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .led {
+      width: 7px;
+      height: 7px;
+      background-color: var(--green);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .lang-link {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--hairline);
+      background-color: var(--canvas);
+      padding: 4px 8px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .lang-link:hover {
+      border-color: var(--ink);
+    }
+
+    main {
+      padding: 24px 20px 28px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .updated {
+      margin: 0 0 20px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      letter-spacing: 0.03em;
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
+      font-size: 14px;
+      letter-spacing: 0.03em;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .disclaimer {
+      margin: 24px 0 8px;
+      padding: 12px 14px;
+      background-color: rgba(255, 79, 0, 0.08);
+      border: 1px solid rgba(255, 79, 0, 0.45);
+      border-radius: 3px;
+      font-size: 13px;
+    }
+
+    .disclaimer strong {
+      color: var(--orange);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact p {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="topbar-title">
+        <span class="led" aria-hidden="true"></span>
+        <span>SUPERFOODS APP · 개인정보 처리방침</span>
+      </div>
+      <a class="lang-link" href="./">EN VERSION</a>
+    </header>
+
+    <main>
+      <h1>개인정보 처리방침</h1>
+      <p class="updated">최종 업데이트: 2027년 1월 1일</p>
+
+      <p>
+        Superfoods("앱")는 Alexey Belikov가 개발하고 배포합니다. 사용자의 개인정보 보호는 최우선 가치이며, Superfoods는 광고, 추적, 제3자 분석 서버 없이 기기 내에서만 작동하는 온디바이스 개인 분석 도구로 설계되었습니다.
+      </p>
+
+      <h2>1. Apple HealthKit 데이터</h2>
+      <p>
+        Superfoods는 사용자가 iOS에서 명시적으로 허용한 경우에만 Apple의 공식 HealthKit 프레임워크를 통해 Apple 건강 앱에서 건강 데이터를 읽어옵니다.
+      </p>
+      <ul>
+        <li>
+          <strong>읽는 지표:</strong> 심박수, 심박변이도(심장 박동 간격 시리즈 및 RMSSD), 안정시 심박수, 호흡수, 수면 중 손목 온도, 수면 단계 및 수면 시간, 걸음 수, 걷기 및 달리기 거리, 활동 에너지 소모량, 운동 기록, VO2 max, 평균 보행 심박수, 보행 속도, 환경 소음 수준 및 큰 소음 이벤트.
+        </li>
+        <li>
+          <strong>기기 내 처리:</strong> 모든 HealthKit 데이터는 네이티브 수학 연산 프레임워크를 사용하여 사용자의 iPhone 내부에서만 로컬로 처리 및 분석됩니다. HealthKit 데이터는 <strong>외부 서버로 전송되지 않으며, 판매되거나 데이터 브로커, 제3자, 광고 네트워크와 공유되지 않습니다</strong>.
+        </li>
+        <li>
+          <strong>iCloud 저장 제외:</strong> Apple App Store 심사 지침(제5.1.3조 (ii)항)을 엄격히 준수하여 개인 생체 정보인 HealthKit 데이터는 <strong>iCloud에 절대 저장되지 않습니다</strong>. iCloud 동기화(Superfoods Pro에서 제공)는 식품·영양제·이벤트 기록, 사용자 정의 분류 트리 및 장보기 목록 체크 상태만 동기화합니다.
+        </li>
+      </ul>
+
+      <h2>2. 식품·영양제·이벤트 기록</h2>
+      <p>
+        '일지' 탭에 입력한 매일의 식품, 영양제 및 이벤트 기록은 기기 내 앱 전용 비공개 저장 공간(샌드박스)에 로컬로 저장됩니다. Superfoods Pro에서 iCloud 동기화를 활성화하면 이러한 기록은 사용자의 개인 Apple iCloud 컨테이너에만 미러링됩니다.
+      </p>
+
+      <h2>3. 앱 내 구입 및 분석 도구</h2>
+      <p>
+        Superfoods Pro는 Apple StoreKit 2를 통해 직접 결제되는 선택형 일회성 구매입니다. Superfoods는 신용카드 번호, 결제 정보 또는 청구지 주소를 수집하거나 저장하지 않습니다. Pro 기능 잠금 해제를 위해 Apple로부터 익명의 거래 확인 정보만 전달받습니다. 어떠한 추적 SDK나 제3자 분석 서비스도 사용하지 않습니다.
+      </p>
+
+      <h2>4. 데이터 보관 및 삭제</h2>
+      <p>사용자는 언제든지 자신의 데이터를 직접 관리할 수 있습니다.</p>
+      <ul>
+        <li>
+          Superfoods Pro에서는 <strong>'설정' → '데이터 내보내기 (.zip)'</strong> 메뉴를 통해 언제든지 모든 기록, 분류 트리 및 통계 순위를 내보낼 수 있습니다.
+        </li>
+        <li>
+          iPhone에서 Superfoods 앱을 삭제하면 기기에 저장된 모든 로컬 데이터가 제거됩니다. HealthKit 읽기 권한은 <strong>iOS '설정' → '개인정보 보호 및 보안' → '건강' → 'Superfoods'</strong>에서 언제든지 철회할 수 있습니다. iCloud 동기화를 사용한 경우 iOS의 iCloud 설정에서 동기화된 사본을 삭제할 수 있습니다.
+        </li>
+      </ul>
+
+      <div class="disclaimer">
+        <strong>의학적 면책 고지:</strong> Superfoods는 정보 제공 및 개인 기록 추적을 목적으로 개인의 통계적 연관성과 관찰 추세를 제공합니다. 본 앱은 의학적 진단을 수행하지 않으며 의학적 조언, 치료 또는 질병 예방을 제공하지 않습니다. 영양제를 복용하거나 식단 및 생활 습관을 변경하기 전에 반드시 자격을 갖춘 의료 전문가와 상담하세요.
+      </div>
+
+      <h2>5. 문의처</h2>
+      <div class="contact">
+        <p>본 개인정보 처리방침 또는 Superfoods 앱과 관련한 문의나 지원 요청은 아래 연락처로 보내주세요.</p>
+        <p><strong>Alexey Belikov</strong></p>
+        <p>Email: <a href="mailto:belikov.research@gmail.com">belikov.research@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/alekseybelikov">github.com/alekseybelikov</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
